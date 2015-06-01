@@ -4,7 +4,15 @@
 
 #### Doing
 
+* 算法学习
+* Solving Program
+
 #### Achievement
+
+* 数据结构
+* 基础算法
+* AC Detail
 
 #### TODO List
 
+* 思绪沉淀
