@@ -5,13 +5,19 @@
 #### Doing
 
 * 算法学习
+    * DP
+    * 贪心
 * Solving Program
+    * [1021](http://www.51nod.com/onlineJudge/questionCode.html#!problemId=1021)
+    * [1022](http://www.51nod.com/onlineJudge/questionCode.html#!problemId=1022)
+
 
 #### Achievement
 
 * 数据结构
-* 基础算法
+* [基础算法](https://github.com/zhiyu-he/algorithm-trip/wiki/Algorithm-Learning)
 * AC Detail
+    * 51nod
 
 #### TODO List
 
